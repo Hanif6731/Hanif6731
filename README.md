@@ -10,9 +10,10 @@
 ---
 
 ### 🚀 About Me
-Senior Software Engineer with 5+ years at **Chaldal (YC S15)**, Bangladesh's largest online grocery, building high-throughput backend and full-stack systems in .NET/F# and React. I own systems end to end — architecture, delivery, operations, mentoring — and I like problems where correctness and scale both matter: supply-chain logistics, customer-success tooling, geocoding, and LLM pipelines in production.
+Senior .NET Engineer at **The Cyber Triad**, leading a 3-member team. Before that, 5+ years at **Chaldal (YC S15)**, Bangladesh's largest online grocery, building high-throughput backend and full-stack systems in .NET/F# and React. I own systems end to end — architecture, delivery, operations, mentoring — and I like problems where correctness and scale both matter: supply-chain logistics, customer-success tooling, geocoding, and LLM pipelines in production.
 
-- 🔭 Currently tech lead and sole maintainer of **Premium Care**, the service behind Chaldal's concierge sales programme (~300 agents); also sole author of the Gemini batch LLM pipeline (**~70k requests/day**)
+- 🔭 Currently leading development of a credential exposure monitoring tool designed for **2,000 concurrent users**
+- ⏪ Previously tech lead of **Premium Care**, the service behind Chaldal's concierge sales programme (~300 agents), and sole author of the Gemini batch LLM pipeline (**~70k requests/day**)
 - 🛠️ Building on the side: **xRetail** (POS for small shops) and a real-estate platform for **Purple Holdings**
 - 🌏 Open to senior backend / full-stack / LLM engineering roles — remote or relocation
 - 📫 iam.mdhanif@gmail.com
@@ -66,7 +67,13 @@ Senior Software Engineer with 5+ years at **Chaldal (YC S15)**, Bangladesh's lar
 
 ---
 
-### 🏆 Highlights @ Chaldal
+### 💼 Now @ The Cyber Triad
+**Senior .NET Engineer**, Dec 2026 – Present
+- Lead a **3-member team** developing a credential exposure monitoring tool designed for **2,000 concurrent users**.
+
+---
+
+### 🏆 Highlights @ Chaldal (Mar 2021 – Nov 2026)
 - **Premium Care (tech lead, sole maintainer)** — **321 merged PRs** into the F#/Giraffe + MSSQL service behind the concierge sales programme. Built the agent work-queue engine (system-versioned audit tables, optimistic concurrency, due-time indexing) that replaced hand-built daily call lists for ~300 agents, plus state machines for a 20-state customer lifecycle.
 - **LLM batch pipeline (sole author)** — durable Gemini request queue that batches by model and prompt version, submits Vertex AI batch jobs and resumes callers via serialized continuations; **~70k requests/day** at roughly half the cost of real-time calls, with token quotas, usage accounting and an operator console.
 - **AI call-consent compliance** — an LLM detects do-not-call requests in call transcripts, a reviewer confirms, and the number is blocked and synced two-way with the dialer, with a full audit trail.
