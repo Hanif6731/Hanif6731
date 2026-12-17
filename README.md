@@ -12,7 +12,7 @@
 ### 🚀 About Me
 Senior .NET Engineer at **The Cyber Triad**, leading a 3-member team. Before that, 5+ years at **Chaldal (YC S15)**, Bangladesh's largest online grocery, building high-throughput backend and full-stack systems in .NET/F# and React. I own systems end to end — architecture, delivery, operations, mentoring — and I like problems where correctness and scale both matter: supply-chain logistics, customer-success tooling, geocoding, and LLM pipelines in production.
 
-- 🔭 Currently leading development of a credential exposure monitoring tool designed for **2,000 concurrent users**
+- 🔭 Currently leading system design and development of a credential exposure monitoring tool built to handle **2,000 concurrent users**
 - ⏪ Previously tech lead of **Premium Care**, the service behind Chaldal's concierge sales programme (~300 agents), and sole author of the Gemini batch LLM pipeline (**~70k requests/day**)
 - 🛠️ Building on the side: **xRetail** (POS for small shops) and a real-estate platform for **Purple Holdings**
 - 🌏 Open to senior backend / full-stack / LLM engineering roles — remote or relocation
@@ -69,7 +69,7 @@ Senior .NET Engineer at **The Cyber Triad**, leading a 3-member team. Before tha
 
 ### 💼 Now @ The Cyber Triad
 **Senior .NET Engineer**, Dec 2026 – Present
-- Lead a **3-member team** developing a credential exposure monitoring tool designed for **2,000 concurrent users**.
+- Leading system design and development of a credential exposure monitoring tool built to handle **2,000 concurrent users**, with a **3-member team**.
 
 ---
 
