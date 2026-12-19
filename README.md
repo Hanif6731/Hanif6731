@@ -12,7 +12,7 @@
 ### 🚀 About Me
 Senior Software Engineer with 5+ years at **Chaldal (YC S15)**, Bangladesh's largest online grocery, building high-throughput backend and full-stack systems in .NET/F# and React. I own systems end to end — architecture, delivery, operations, mentoring — and I like problems where correctness and scale both matter: supply-chain logistics, customer-success tooling, geocoding, and LLM pipelines in production.
 
-- 🔭 Currently tech lead and sole maintainer of **Premium Care**, the service behind Chaldal's concierge sales programme (~300 agents); also sole author of the Gemini batch LLM pipeline (**~70k requests/day**)
+- 🔭 At Chaldal: tech lead of **Premium Care**, the service behind the concierge sales programme (~300 agents), and sole author of the Gemini batch LLM pipeline (**~70k requests/day**)
 - 🛠️ Building on the side: **xRetail** (POS for small shops) and a real-estate platform for **Purple Holdings**
 - 🌏 Open to senior backend / full-stack / LLM engineering roles — remote or relocation
 - 📫 iam.mdhanif@gmail.com
